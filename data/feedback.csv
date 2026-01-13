@@ -1,0 +1,17 @@
+ID,Name,Rating,Message,Sentiment
+1,Praveen Kumar,5,"The service was very good and fast
+",Positive
+2,Praveen Kumar,4,"The service was very good and fast
+",Positive
+3,Praveen Kumar,3,"The service was very good and fast
+",Positive
+4,Praveen Kumar,2,Service was good but delivery was slow,Positive
+5,Praveen Kumar,3,"Service is okay, nothing special.",Positive
+6,Praveen Kumar,2,"Bad experience, response was slow.",Negative
+7,Praveen Kumar,2,"Very good service, fast response and polite staff.",Positive
+8,Anand,3,very poor ,Negative
+9,Praveen Kumar,5,college is very poor,Negative
+10,Praveen Kumar,5,product is wrost,Neutral
+11,Praveen Kumar,5,add,Neutral
+12,Praveen Kumar,5,Good Product,Positive
+13,Praveen Kumar,4,sadas,Neutral
